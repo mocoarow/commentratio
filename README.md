@@ -1,5 +1,11 @@
 # commentratio
 
+[![Test](https://img.shields.io/github/actions/workflow/status/mocoarow/commentratio/test.yml?branch=main&event=push&logo=github&label=test)](https://github.com/mocoarow/commentratio/actions/workflows/test.yml)
+[![Codecov](https://img.shields.io/codecov/c/github/mocoarow/commentratio?logo=codecov)](https://codecov.io/gh/mocoarow/commentratio)
+[![Go Reference](https://pkg.go.dev/badge/github.com/mocoarow/commentratio.svg)](https://pkg.go.dev/github.com/mocoarow/commentratio)
+[![Go Report Card](https://goreportcard.com/badge/github.com/mocoarow/commentratio)](https://goreportcard.com/report/github.com/mocoarow/commentratio)
+[![Release](https://img.shields.io/github/v/release/mocoarow/commentratio?logo=github)](https://github.com/mocoarow/commentratio/releases/latest)
+
 `commentratio` is a Go static analysis tool (linter) that reports comments that are too long for the code they describe, such as a 10-line GoDoc on a 10-line function. It also reports exported declarations that are long enough to need a GoDoc but have none.
 
 Existing linters can limit the length of a comment, but not its length relative to the code it documents.
